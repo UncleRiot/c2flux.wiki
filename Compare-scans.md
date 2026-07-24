@@ -1,5 +1,9 @@
 # Compare scans
 
+<img width="417" height="394" alt="grafik" src="https://github.com/user-attachments/assets/28825c04-02ba-4e37-9103-727e723daae4" />
+
+
+
 <img width="883" height="1104" alt="grafik" src="https://github.com/user-attachments/assets/433d792d-8324-493a-9bfe-f36e5d15455a" />
 
 c² flux can compare two saved scans.
