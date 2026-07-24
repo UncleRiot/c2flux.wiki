@@ -4,7 +4,7 @@
 
 Choose a drive from the top bar or select a folder.
 
-<img width="483" height="287" alt="grafik" src="https://github.com/user-attachments/assets/7f5f9b10-197b-4245-930f-4b60268ba69b" />
+<img width="240" height="145" alt="grafik" src="https://github.com/user-attachments/assets/7f5f9b10-197b-4245-930f-4b60268ba69b" />
 
 
 ## 2. Start the scan
