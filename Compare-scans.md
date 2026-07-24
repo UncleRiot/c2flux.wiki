@@ -1,6 +1,9 @@
 # Compare scans
 
+<img width="883" height="1104" alt="grafik" src="https://github.com/user-attachments/assets/433d792d-8324-493a-9bfe-f36e5d15455a" />
+
 c² flux can compare two saved scans.
+
 
 ## What it shows
 
@@ -14,7 +17,6 @@ c² flux can compare two saved scans.
 
 Saved scans are stored in a SQLite database.
 
-<img width="1104" height="1380" alt="grafik" src="https://github.com/user-attachments/assets/433d792d-8324-493a-9bfe-f36e5d15455a" />
 
 
 SQLite is a small local database file. No server is required.
