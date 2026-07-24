@@ -1,6 +1,6 @@
 # c² flux
 
-<img width="1517" height="795" alt="grafik" src="https://github.com/user-attachments/assets/8c42b146-17a6-4d3d-b068-debeeb3799b9" />
+<img width="758" height="391" alt="grafik" src="https://github.com/user-attachments/assets/8c42b146-17a6-4d3d-b068-debeeb3799b9" />
 
 
 c² flux quickly shows which files and folders use your disk space.
