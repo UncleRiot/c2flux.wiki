@@ -2,7 +2,7 @@
 
 c² flux can search scanned data very quickly.
 
-<img width="1287" height="926" alt="grafik" src="https://github.com/user-attachments/assets/bb354e28-b51b-4634-a43f-c5c9242ee9d3" />
+<img width="965" height="694" alt="grafik" src="https://github.com/user-attachments/assets/bb354e28-b51b-4634-a43f-c5c9242ee9d3" />
 
 
 ## What you can search
