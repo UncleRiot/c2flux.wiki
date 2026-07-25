@@ -12,6 +12,7 @@
 - [Compare scans](Compare-scans)
 - [Settings](Settings)
 - [Save and Load Scan Results](Save-and-Load-Scan-Results)
+- [Export](Export)
 - [Automatic Updates](Automatic-Updates)
 - [Language Support](Language-Support)
 - [Data Storage and Privacy](Data-Storage-and-Privacy)
