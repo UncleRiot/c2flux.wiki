@@ -19,7 +19,7 @@ Enable:
 
 A dialog shows the available version.
 
-<img width="422" height="215" alt="grafik" src="https://github.com/user-attachments/assets/5f98ec6e-3a77-4b60-b72f-0950924d1be9" />
+<img width="353" height="172" alt="grafik" src="https://github.com/user-attachments/assets/5f98ec6e-3a77-4b60-b72f-0950924d1be9" />
 
 
 Choose:
