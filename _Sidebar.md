@@ -11,4 +11,5 @@
 - [Fast search](Fast-search)
 - [Compare scans](Compare-scans)
 - [Settings](Settings)
+- [Data Storage and Privacy](Data-Storage-and-Privacy)
 - [FAQ](FAQ)
