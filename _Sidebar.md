@@ -11,6 +11,7 @@
 - [Fast search](Fast-search)
 - [Compare scans](Compare-scans)
 - [Settings](Settings)
+- [Save and Load Scan Results](Save-and-Load-Scan-Results)
 - [Automatic Updates](Automatic-Updates)
 - [Language Support](Language-Support)
 - [Data Storage and Privacy](Data-Storage-and-Privacy)
