@@ -5,6 +5,7 @@
 - [Quick Start](Quick-Start)
 - [Why c² flux is so fast](Why-c²-flux-is-so-fast)
 - [Explorer context menu](Explorer-context-menu)
+- [Scan Methods and Performance](Scan-Methods-and-Performance)
 - [Storage History](Storage-History)
 - [Fast search](Fast-search)
 - [Compare scans](Compare-scans)
