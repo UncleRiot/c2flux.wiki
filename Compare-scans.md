@@ -1,41 +1,51 @@
 # Compare scans
 
-<img width="417" height="394" alt="grafik" src="https://github.com/user-attachments/assets/28825c04-02ba-4e37-9103-727e723daae4" />
+c² flux can save scan results in a local SQLite database and compare two points in time.
 
+## Enable scan history
 
+Open:
 
-<img width="883" height="1104" alt="grafik" src="https://github.com/user-attachments/assets/433d792d-8324-493a-9bfe-f36e5d15455a" />
+**File → Settings → Statistics**
 
-c² flux can compare two saved scans.
+Enable:
+
+**Save scan history**
+
+You can also configure:
+
+- the database location
+- the maximum number of saved scans per path
+
+<img width="391" height="369" alt="Scan history settings" src="https://github.com/user-attachments/assets/679f3a93-39bc-47a8-8a54-e4907c6e7f61" />
+
+## Start a comparison
+
+Open:
+
+**Tools → Compare scans**
+
+Select two different scans and click **Compare**.
 
 
 ## What it shows
 
-- New files
-- Changed files
-- Deleted files
-- Folder growth
-- Largest changes
+- new files
+- changed files
+- deleted files
+- folder growth
+- largest changes
+
+<img width="834" height="663" alt="Scan comparison overview" src="https://github.com/user-attachments/assets/75c726cd-1fd9-4df4-97e4-9ae7be9e7baa" />
+
+Detailed views help identify where storage usage changed.
+
+
 
 ## How it works
 
-Saved scans are stored in a SQLite database.
+The saved scans are stored in a local SQLite database.
 
+SQLite is a lightweight database file and does not require a server.
 
-
-SQLite is a small local database file. No server is required.
-
-## Why it is useful
-
-You can quickly see:
-
-- what used more space
-- which folders grew
-- which files appeared
-- what was removed
-
-## Start a comparison
-
-Open **Tools → Compare scans**.
-
-Select two scans and click **Compare**.
+The database size depends on the number and size of stored scans.
