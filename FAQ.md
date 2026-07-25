@@ -27,3 +27,7 @@ Some protected or unreadable folders may be skipped.
 ## How do I verify a download?
 
 Compare the SHA-256 hash with `SHA256SUMS.txt` from the GitHub release.
+
+## Was AI involved
+
+Sure. I spent hundreds of hours while using AI to support my work. Without it, I would have spent thousands of hours.
