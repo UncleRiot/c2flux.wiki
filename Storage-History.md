@@ -2,7 +2,7 @@
 
 Storage History shows how the free and used space of a drive changes over time.
 
-<img width="1358" height="647" alt="grafik" src="https://github.com/user-attachments/assets/0b18d32b-ffcc-42d7-ae6d-d4a54c54cf15" />
+<img width="1358" height="547" alt="grafik" src="https://github.com/user-attachments/assets/0b18d32b-ffcc-42d7-ae6d-d4a54c54cf15" />
 
 
 It is useful for spotting:
