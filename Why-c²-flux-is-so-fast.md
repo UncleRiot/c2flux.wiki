@@ -1,25 +1,26 @@
 # Why c² flux is so fast
 
-c² flux is designed to read as little unnecessary data as possible.
+c² flux is designed to avoid unnecessary file system work and automatically uses the fastest available scan method.
 
-## Fast scan methods
+## First scan
 
-On NTFS drives, c² flux can use the Master File Table (MFT).
+The first scan may take longer because all file and folder information must be read.
 
-The MFT is the file system’s own index. Instead of opening every folder one by one, c² flux can read file and folder information directly from this index.
+## Repeated scans
 
-If MFT access is not available, c² flux automatically falls back to another fast Windows API and, if necessary, to the normal scan method.
+Later scans can be much faster because c² flux uses cached data and only checks for changes.
 
-## Why this matters
+<img width="760" height="123" alt="Completed scan in c² flux" src="https://github.com/user-attachments/assets/d2a6c7af-7cc7-4d1f-b9ba-49f3e09ce9dc" />
 
-<img width="760" height="123" alt="grafik" src="https://github.com/user-attachments/assets/d2a6c7af-7cc7-4d1f-b9ba-49f3e09ce9dc" />
+## MFT scan
 
+When c² flux runs with administrator rights, it can use the NTFS Master File Table.
 
-Traditional tools often walk through the full folder structure.
+The MFT is Windows’ own file system index. Instead of opening every folder one by one, c² flux can read file and folder information directly from this index.
 
-c² flux can often skip much of that work.
+<img width="385" height="207" alt="Administrator and MFT scan option" src="https://github.com/user-attachments/assets/f72e66c3-4b49-46a5-b492-ca96a0d1d40c" />
 
-This means:
+This usually means:
 
 - fewer file system calls
 - less waiting
@@ -28,6 +29,6 @@ This means:
 
 ## Automatic fallback
 
-Speed never comes before reliability.
+If MFT access is not available, c² flux automatically switches to another fast Windows method or, if necessary, to the normal scan mode.
 
-c² flux chooses the fastest available method and falls back automatically when required.
+Speed never comes before reliability.
