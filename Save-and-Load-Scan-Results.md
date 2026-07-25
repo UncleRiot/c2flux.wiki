@@ -19,9 +19,9 @@ Open:
 Select a previously saved scan result.
 
 <img width="141" height="189" alt="grafik" src="https://github.com/user-attachments/assets/0d405527-eea0-4a32-8bda-7fad369bf4b1" />
-
-
-<img width="763" height="218836" alt="grafik" src="https://github.com/user-attachments/assets/eade175f-caf2-48c8-bd24-3a5794ce3d07" />
+<br>
+<br>
+<img width="763" height="188" alt="grafik" src="https://github.com/user-attachments/assets/eade175f-caf2-48c8-bd24-3a5794ce3d07" />
 
 
 
