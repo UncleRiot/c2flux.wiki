@@ -14,5 +14,4 @@
 - [Export](Export)
 - [Automatic Updates](Automatic-Updates)
 - [Language Support](Language-Support)
-- [Data Storage and Privacy](Data-Storage-and-Privacy)
 - [FAQ](FAQ)
