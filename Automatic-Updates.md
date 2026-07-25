@@ -12,7 +12,7 @@ Enable:
 
 **Automatically check for updates**
 
-<img width="522" height="493" alt="grafik" src="https://github.com/user-attachments/assets/3d59b4c8-ffbd-4bba-8b3d-d3f4730d4273" />
+<img width="441" height="394" alt="grafik" src="https://github.com/user-attachments/assets/3d59b4c8-ffbd-4bba-8b3d-d3f4730d4273" />
 
 
 ## When an update is found
