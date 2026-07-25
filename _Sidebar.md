@@ -9,7 +9,6 @@
 - [Main Views](Main-Views)
 - [Storage History](Storage-History)
 - [Search](Search)
-- [Fast search](Fast-search)
 - [Compare scans](Compare-scans)
 - [Settings](Settings)
 - [Save and Load Scan Results](Save-and-Load-Scan-Results)
