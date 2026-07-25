@@ -6,7 +6,7 @@ Get the latest version from:
 
 https://github.com/UncleRiot/c2flux/releases
 
-<img width="1133" height="544" alt="grafik" src="https://github.com/user-attachments/assets/f0543220-7049-4f57-a08a-f951b52766b8" />
+<img width="1133" height="480" alt="grafik" src="https://github.com/user-attachments/assets/f0543220-7049-4f57-a08a-f951b52766b8" />
 
 
 Download:
