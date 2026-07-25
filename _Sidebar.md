@@ -11,7 +11,6 @@
 - [Search](Search)
 - [Fast search](Fast-search)
 - [Compare scans](Compare-scans)
-- [Scan History Database](Scan-History-Database)
 - [Settings](Settings)
 - [Save and Load Scan Results](Save-and-Load-Scan-Results)
 - [Export](Export)
