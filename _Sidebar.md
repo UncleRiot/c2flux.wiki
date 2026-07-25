@@ -7,6 +7,7 @@
 - [Explorer context menu](Explorer-context-menu)
 - [Scan Methods and Performance](Scan-Methods-and-Performance)
 - [Storage History](Storage-History)
+- [Search](Search)
 - [Fast search](Fast-search)
 - [Compare scans](Compare-scans)
 - [Settings](Settings)
