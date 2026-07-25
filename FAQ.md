@@ -2,32 +2,50 @@
 
 ## Is c² flux free?
 
-Yes.
+Yes. c² flux is free and open-source software licensed under GPLv3.
 
 ## Does c² flux upload my data?
 
-No. Scans and history stay on your computer.
+No. Scan results, history, settings, and language files stay on your computer.
+
+The automatic update check only contacts GitHub to check for a newer release.
 
 ## Why does Windows ask for administrator rights?
 
 Administrator rights can improve scan speed and access.
 
-## Where is the scan history stored?
+They also allow c² flux to use the faster MFT scan on supported NTFS drives.
 
-In a local SQLite database.
+## Where is the data stored?
 
-## Can I move the database?
+- `Settings\settings.json`  
+  Application settings
 
-Yes. Open **Settings → Statistics**.
+- `ScanHistory\storage_history.json`  
+  Storage History data
+
+- `ScanHistory\...db`  
+  Optional SQLite database for scan comparison
+
+- `Languages\lang_*.json`  
+  Additional language files
+
+## Can I move the SQLite database?
+
+Yes. Open:
+
+**File → Settings → Statistics**
 
 ## Why is a folder missing?
 
-Some protected or unreadable folders may be skipped.
+Some protected, unreadable, or restricted folders may be skipped.
 
 ## How do I verify a download?
 
-Compare the SHA-256 hash with `SHA256SUMS.txt` from the GitHub release.
+Compare the SHA-256 hash of the downloaded ZIP with `SHA256SUMS.txt` from the same GitHub release.
 
-## Was AI involved
+## Was AI involved?
 
-Sure. I spent hundreds of hours while using AI to support my work. Without it, I would have spent thousands of hours.
+Yes. LLMs were used for coding assistance, debugging, and iteration.
+
+The project still required several hundred hours of human architecture, testing, validation, refinement, and decision-making.
