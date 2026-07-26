@@ -2,6 +2,9 @@
 
 <img width="758" height="391" alt="grafik" src="https://github.com/user-attachments/assets/8c42b146-17a6-4d3d-b068-debeeb3799b9" />
 
+<br><br>
+> **Security and packaging note:** VirusTotal and other automated analysis platforms may report heuristic findings for c² flux. A short explanation of these findings and the current evaluation of single-file versus multi-file releases is available here: [Security scanner findings and release packaging](Security-scanner-findings-and-release-packaging).
+<br><br>
 
 ## Quick Start
 
