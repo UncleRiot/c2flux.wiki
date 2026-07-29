@@ -6,7 +6,7 @@ c² flux offers several ways to view scan results.
 
 Shows detailed file and folder information.
 
-<img width="1129" height="558" alt="grafik" src="https://github.com/user-attachments/assets/55d8cbe3-4ef0-425f-b2ab-1bc72e90902c" />
+<img width="1129" height="458" alt="grafik" src="https://github.com/user-attachments/assets/55d8cbe3-4ef0-425f-b2ab-1bc72e90902c" />
 
 
 ## Pie Chart
