@@ -1,7 +1,6 @@
 ## c² flux Wiki
 
 - [Home](Home)
-- [Security scanner findings and release packaging](Security-scanner-findings-and-release-packaging)
 - [Download and Installation](Download-and-Installation)
 - [Quick Start](Quick-Start)
 - [Why c² flux is so fast](Why-c²-flux-is-so-fast)
@@ -15,4 +14,5 @@
 - [Settings](Settings)
 - [Language Support](Language-Support)
 - [Automatic Updates](Automatic-Updates)
+- [Security scanner findings and release packaging](Security-scanner-findings-and-release-packaging)
 - [FAQ](FAQ)
