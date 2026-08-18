@@ -4,17 +4,19 @@ Open:
 
 **File → Settings**
 
-<img width="417" height="394" alt="grafik" src="https://github.com/user-attachments/assets/742f535d-19a4-4c68-b3e3-afbc4432c25d" />
-
-
-
+<img width="522" height="486" alt="Settings" src="https://github.com/user-attachments/assets/5a2bf8b7-cc52-4bd1-8061-57ca9d454362" />
 
 ## General
 
-- language
-- theme
+- Language
+- Show files in tree
+- c² flux scan
+- Skip reparse points
+- Start elevated
+- Elevation prompt on startup
 - Explorer context menu
-- automatic update checks
+- Explorer search context menu
+- Automatic update checks
 
 See also:
 
@@ -22,26 +24,56 @@ See also:
 - [Automatic Updates](Automatic-Updates)
 - [Explorer context menu](Explorer-context-menu)
 
-## Statistics
+## UI
 
-- save scan history
-- database location
-- maximum saved scans per path
+- Application layout
+- Bar chart bar height
+- Sunburst depth
+- Maximum sunburst items
+- Show partition panel
 
-See also:
+## History
 
-- [Compare scans](Compare-scans)
+- Save detailed scan history
+- Current Scan History database size
+- Reusable database space
+- Auto-compact DB
+- Auto-purge
+- Maximum snapshot age
+- Maximum snapshots per drive
+
+### Auto-purge
+
+Auto-purge is disabled by default.
+
+When enabled, the purge options become available.
+
+Default values:
+
+- Maximum age: **90 days**
+- Maximum snapshots per drive: **20**
+
+### Auto-compact DB
+
+Auto-compact DB is disabled by default.
+
+When enabled, c² flux checks the reusable database space after successful scans.
+
+The database is compacted when at least **30%** of the database consists of reusable SQLite pages.
 
 ## Export
 
 - CSV options
-- export depth
-- size columns
+- Export depth
+- Size columns
 
 See also:
 
 - [Export](Export)
 
-## Colors
+## Logging
 
-Adjust chart and partition colors.
+- Log level
+- Automatic log saving
+- Maximum log file size
+
