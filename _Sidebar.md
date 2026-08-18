@@ -8,7 +8,7 @@
 - [Main Views](Main-Views)
 - [Search](Search)
 - [Explorer context menu](Explorer-context-menu)
-- [Storage History](Storage-History)
+- [Scan History](Scan-History)
 - [Compare scans](Compare-scans)
 - [Save and Load Scan Results](Save-and-Load-Scan-Results)
 - [Export](Export)
