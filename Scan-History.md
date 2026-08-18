@@ -2,7 +2,12 @@
 
 Scan History shows how the free and used space of a drive changes over time.
 
-<img width="1358" height="500" alt="grafik" src="https://github.com/user-attachments/assets/0b18d32b-ffcc-42d7-ae6d-d4a54c54cf15" />
+<img width="846" height="545" alt="grafik" src="https://github.com/user-attachments/assets/d54fa68b-98f8-45aa-8b50-4f5346cb6e15" />
+
+
+Rightklick on an item -> Details:
+
+<img width="884" height="490" alt="grafik" src="https://github.com/user-attachments/assets/d161a198-a72d-47ae-87ec-ded8af3fb87c" />
 
 
 It is useful for spotting:
