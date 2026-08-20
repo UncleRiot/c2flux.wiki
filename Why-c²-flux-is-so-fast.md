@@ -34,6 +34,11 @@ This usually means:
 
 ## MFT scan with c²flux enabled
 
+Admin mode enables MFT scanning. Enabling c² flux switches to an optimized MFT processing engine that builds the 
+file tree with significantly less allocation and path-processing overhead.
+
+That means far fewer filesystem calls, less directory enumeration overhead, and much better sequential access to metadata such as file names, sizes, timestamps, and attributes.
+
 <img width="390" height="319" alt="grafik" src="https://github.com/user-attachments/assets/6d5ffb7a-f16f-4cb0-9aa5-bf268ea8f129" />
 
 <br><br>
