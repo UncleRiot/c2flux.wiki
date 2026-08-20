@@ -13,8 +13,7 @@ The first scan may take longer because all file and folder information must be r
 
 Later scans can be much faster because c² flux uses cached data and only checks for changes.
 
-
-<img width="1180" height="75" alt="grafik" src="https://github.com/user-attachments/assets/122473dd-af65-451f-8703-0a4927c578fe" />
+<img width="1180" height="49" alt="grafik" src="https://github.com/user-attachments/assets/122473dd-af65-451f-8703-0a4927c578fe" />
 
 
 ## MFT scan
