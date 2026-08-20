@@ -37,7 +37,7 @@ Makes size differences easier to compare.
 
 Highlights important space usage information.
 
-<img width="1129" height="458" alt="grafik" src="https://github.com/user-attachments/assets/f40bc533-cba1-4015-846d-7a7a35a5fffb" />
+<img width="870" height="115" alt="grafik" src="https://github.com/user-attachments/assets/dac2a1cd-b6ed-4a15-b499-9717133c7ea9" />
 
 
 ## Storage History
