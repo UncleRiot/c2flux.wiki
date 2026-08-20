@@ -37,19 +37,28 @@ Makes size differences easier to compare.
 
 Highlights important space usage information.
 
-
+**Extensions: Show usage by file-extension**
 
 <img width="870" height="144" alt="grafik" src="https://github.com/user-attachments/assets/dac2a1cd-b6ed-4a15-b499-9717133c7ea9" />
 
 <br><br>
 
+**File types: Show usage by file type**
+
 <img width="870" height="225" alt="grafik" src="https://github.com/user-attachments/assets/d82ac627-2aeb-4899-8e2e-62292d93d533" />
 
 <br><br>
 
+**Largest files: Show usage by latgest files**
+
 <img width="870" height="160" alt="grafik" src="https://github.com/user-attachments/assets/b5e19019-5080-4973-aec7-1a429a76ea61" />
 
 <br><br>
+
+**Redundancies: Show files thes exist multiple times**
+
+Needs some extra-time, writes a hash-database to RedundancyCache\redundancy_hash_cache.bin.
+Could be deleted within the settings.
 
 <img width="870" height="180" alt="grafik" src="https://github.com/user-attachments/assets/1d3a3275-8767-47e7-b190-d7e656dba89d" />
 
