@@ -1,6 +1,6 @@
 # c² flux
 
-<img width="1143" height="602" alt="grafik" src="https://github.com/user-attachments/assets/f1faa705-43b0-426c-9950-03576e62d18c" />
+<img width="1143" height="550" alt="grafik" src="https://github.com/user-attachments/assets/f1faa705-43b0-426c-9950-03576e62d18c" />
 
 
 <br><br>
