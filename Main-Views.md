@@ -39,9 +39,13 @@ Highlights important space usage information.
 
 <img width="870" height="144" alt="grafik" src="https://github.com/user-attachments/assets/dac2a1cd-b6ed-4a15-b499-9717133c7ea9" />
 
-<br>
+<br><br>
+
 <img width="870" height="225" alt="grafik" src="https://github.com/user-attachments/assets/d82ac627-2aeb-4899-8e2e-62292d93d533" />
 
+<br><br>
+
+<img width="870" height="144" alt="grafik" src="https://github.com/user-attachments/assets/b5e19019-5080-4973-aec7-1a429a76ea61" />
 
 
 ## Storage History
