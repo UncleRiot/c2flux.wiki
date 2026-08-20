@@ -18,7 +18,7 @@ Shows how storage is distributed.
 
 ## Sunburst
 
-<img width="1181" height="480" alt="grafik" src="https://github.com/user-attachments/assets/b564d9bb-21f6-4d5f-9d90-2088b25a3c50" />
+<img width="1181" height="490" alt="grafik" src="https://github.com/user-attachments/assets/b564d9bb-21f6-4d5f-9d90-2088b25a3c50" />
 
 
 ## Bar Chart
