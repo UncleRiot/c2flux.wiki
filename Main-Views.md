@@ -63,8 +63,12 @@ Could be deleted within the settings.
 <img width="870" height="180" alt="grafik" src="https://github.com/user-attachments/assets/1d3a3275-8767-47e7-b190-d7e656dba89d" />
 
 
-## Storage History
+## Scan History
 
 Shows how used and free space change over time.
 
-<img width="1129" height="458" alt="grafik" src="https://github.com/user-attachments/assets/ab8fcff9-559e-449c-ad5e-807ec89eeb4d" />
+<img width="1129" height="458" alt="grafik" src="https://github.com/user-attachments/assets/9c25a4eb-735f-4dba-82fd-509fcf39c0f6" />
+
+Details regarding what has changed are available if activated in the settings:
+
+<img width="391" height="369" alt="grafik" src="https://github.com/user-attachments/assets/0edcb74b-a548-480b-beee-42f7caf18c9f" />
