@@ -37,6 +37,8 @@ Makes size differences easier to compare.
 
 Highlights important space usage information.
 
+
+
 <img width="870" height="144" alt="grafik" src="https://github.com/user-attachments/assets/dac2a1cd-b6ed-4a15-b499-9717133c7ea9" />
 
 <br><br>
