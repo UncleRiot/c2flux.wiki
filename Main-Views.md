@@ -69,6 +69,12 @@ Shows how used and free space change over time.
 
 <img width="1129" height="458" alt="grafik" src="https://github.com/user-attachments/assets/9c25a4eb-735f-4dba-82fd-509fcf39c0f6" />
 
+<br><br>
+
 Details regarding what has changed are available if activated in the settings:
 
 <img width="391" height="369" alt="grafik" src="https://github.com/user-attachments/assets/0edcb74b-a548-480b-beee-42f7caf18c9f" />
+
+<br><br>
+
+<img width="736" height="320" alt="grafik" src="https://github.com/user-attachments/assets/02c538d1-4780-4e2e-ab28-d6ada43901fb" />
