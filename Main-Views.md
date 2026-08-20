@@ -55,7 +55,7 @@ Highlights important space usage information.
 
 <br><br>
 
-**Redundancies: Show files thes exist multiple times**
+**Redundancies: Show files that exist multiple times**
 
 Needs some extra-time, writes a hash-database to RedundancyCache\redundancy_hash_cache.bin.
 Could be deleted within the settings.
