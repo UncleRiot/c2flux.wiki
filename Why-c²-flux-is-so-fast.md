@@ -31,6 +31,14 @@ This usually means:
 - lower overhead
 - very fast results, even on large drives
 
+
+## MFT sca with c²flux enabled
+
+<img width="390" height="319" alt="grafik" src="https://github.com/user-attachments/assets/6d5ffb7a-f16f-4cb0-9aa5-bf268ea8f129" />
+
+<img width="1180" height="546" alt="grafik" src="https://github.com/user-attachments/assets/c3d6b642-4ffb-4b77-8fb1-3831c3eeea51" />
+
+
 ## Automatic fallback
 
 If MFT access is not available, c² flux automatically switches to another fast Windows method or, if necessary, to the normal scan mode.
