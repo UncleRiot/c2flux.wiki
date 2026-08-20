@@ -45,7 +45,7 @@ Highlights important space usage information.
 
 <br><br>
 
-<img width="870" height="148" alt="grafik" src="https://github.com/user-attachments/assets/b5e19019-5080-4973-aec7-1a429a76ea61" />
+<img width="870" height="160" alt="grafik" src="https://github.com/user-attachments/assets/b5e19019-5080-4973-aec7-1a429a76ea61" />
 
 
 
