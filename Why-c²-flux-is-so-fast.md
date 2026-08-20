@@ -2,6 +2,9 @@
 
 c² flux is designed to avoid unnecessary file system work and automatically uses the fastest available scan method.
 
+<img width="1180" height="590" alt="grafik" src="https://github.com/user-attachments/assets/cfce45a1-84cf-4961-9e63-d38d53cfb334" />
+
+
 ## First scan
 
 The first scan may take longer because all file and folder information must be read.
