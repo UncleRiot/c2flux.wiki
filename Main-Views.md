@@ -75,6 +75,6 @@ Details regarding what has changed are available if activated in the settings:
 
 <img width="391" height="369" alt="grafik" src="https://github.com/user-attachments/assets/0edcb74b-a548-480b-beee-42f7caf18c9f" />
 
-<br><br>
+<br>
 
-<img width="736" height="320" alt="grafik" src="https://github.com/user-attachments/assets/02c538d1-4780-4e2e-ab28-d6ada43901fb" />
+<img width="736" height="328" alt="grafik" src="https://github.com/user-attachments/assets/02c538d1-4780-4e2e-ab28-d6ada43901fb" />
