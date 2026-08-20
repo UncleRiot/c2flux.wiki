@@ -9,7 +9,6 @@
 - [Search](Search)
 - [Explorer context menu](Explorer-context-menu)
 - [Scan History](Scan-History)
-- [Compare scans](Compare-scans)
 - [Save and Load Scan Results](Save-and-Load-Scan-Results)
 - [Export](Export)
 - [Settings](Settings)
