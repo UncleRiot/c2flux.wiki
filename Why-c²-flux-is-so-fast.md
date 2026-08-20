@@ -37,6 +37,7 @@ This usually means:
 <img width="390" height="319" alt="grafik" src="https://github.com/user-attachments/assets/6d5ffb7a-f16f-4cb0-9aa5-bf268ea8f129" />
 
 
+
 <img width="1180" height="546" alt="grafik" src="https://github.com/user-attachments/assets/c3d6b642-4ffb-4b77-8fb1-3831c3eeea51" />
 
 
