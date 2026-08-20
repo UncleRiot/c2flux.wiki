@@ -16,16 +16,21 @@ Shows how storage is distributed.
 <img width="1129" height="458" alt="grafik" src="https://github.com/user-attachments/assets/c190c406-a855-4eba-9622-6eaefddf6e90" />
 
 
-## Sunburst
-
-<img width="1181" height="490" alt="grafik" src="https://github.com/user-attachments/assets/b564d9bb-21f6-4d5f-9d90-2088b25a3c50" />
-
-
 ## Bar Chart
 
 Makes size differences easier to compare.
 
 <img width="1129" height="458" alt="grafik" src="https://github.com/user-attachments/assets/11b10ef6-d641-4574-8e59-4dbf7abcdb9a" />
+
+
+## Sunburst
+
+<img width="1181" height="490" alt="grafik" src="https://github.com/user-attachments/assets/b564d9bb-21f6-4d5f-9d90-2088b25a3c50" />
+
+
+## Treemap
+
+<img width="1181" height="490" alt="grafik" src="https://github.com/user-attachments/assets/25210c86-213f-4963-b2c8-1ef977624ba1" />
 
 
 ## Analysis
