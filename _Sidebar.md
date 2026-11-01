@@ -5,6 +5,7 @@
 - [Quick Start](Quick-Start)
 - [Why c² flux is so fast](Why-c²-flux-is-so-fast)
 - [c²flux Scan (Hyperspeed)](https://github.com/UncleRiot/c2flux/wiki/c%C2%B2flux-Scan-(Hyperspeed))
+- [Scan comparison]
 - [Main Views](Main-Views)
 - [Search](Search)
 - [Explorer context menu](Explorer-context-menu)
